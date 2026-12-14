@@ -1,0 +1,6 @@
+#include <windows.h>
+
+1 ICON "app.ico"
+
+101 RCDATA "ScreenReplayer.exe"
+102 RCDATA "uninstall.exe"
